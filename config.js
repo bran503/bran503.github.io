@@ -8,10 +8,7 @@ window.PORTFOLIO_CONFIG = {
   role: "Estudiante de Ingeniería en Sistemas Informáticos · UES",
   bio: "Estudiante de tercer año de Ingeniería en Sistemas Informáticos en la Universidad de El Salvador. Me gusta aprender construyendo: trabajo principalmente con Java y también he desarrollado proyectos en Rust, C++, JavaScript, Python y PHP, desde estructuras de datos y grafos hasta APIs y aplicaciones web. Busco seguir creciendo como desarrollador y aportar en proyectos reales.",
 
-  // Repos que quieres destacar arriba (nombres exactos). Vacío = los de más estrellas.
-  featured: [],
-
-  // Repos que NO quieres mostrar
+  // Repos que no cuentan para estrellas/lenguajes
   hidden: ["copia2", "next-platform-starter"],
 
   // Mostrar forks
